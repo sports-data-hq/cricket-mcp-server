@@ -1,6 +1,6 @@
 # YorkerAPI Sample Data Licence
 
-This sample (the last completed season of cricket for 29 competitions: batting, bowling, elo, innings, matches, standings) is provided by YorkerAPI, a SportsDataHQ API from OWSH Unlimited LLC.
+This sample (the last completed season of cricket for 30 competitions: batting, bowling, elo, innings, matches, standings) is provided by YorkerAPI, a SportsDataHQ API from OWSH Unlimited LLC.
 
 Match data from Cricsheet (https://cricsheet.org), under the Open Data Commons Attribution License and CC BY 4.0. Those parts may be shared under their own licences; our ratings and summaries are under this licence.
 

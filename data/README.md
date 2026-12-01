@@ -4,7 +4,7 @@ The last completed season of cricket as CSV, free to use under the [YorkerAPI Sa
 
 **Download:** the latest `yorkerapi-season-pack.zip` from this repository's [season-pack release](https://github.com/sports-data-hq/yorkerapi-mcp/releases/tag/season-pack). `preview/` holds the first 100 rows of a few files.
 
-Seasons: 2025, 2025-26, 2026. Season naming: the year a season or series starts. Competitions, by their API id: bbl, blast, blast-women, bpl, county, cpl, ecb-women-s-one-day-cup, european-t20-premier-league, hundred, hundred-women, ilt20, ipl, lpl, major-clubs-limited-over-tournament, major-clubs-t20-tournament, major-league-tournament, mlc, odi-men, odi-women, one-day-cup, plunket-shield, psl, sa20, super-smash, super-smash-women, t20i-men, t20i-women, test-men, wpl. No odds, props or play-by-play: those, every earlier season and live data are on the API, free to start at https://yorkerapi.com/signup?utm_source=github&utm_medium=pack&utm_campaign=yorkerapi-pack.
+Seasons: 2025, 2025-26, 2026, 2026-27. Season naming: the year a season or series starts. Competitions, by their API id: bbl, blast, blast-women, bpl, county, cpl, ecb-women-s-one-day-cup, european-t20-premier-league, hundred, hundred-women, ilt20, ipl, lpl, major-clubs-limited-over-tournament, major-clubs-t20-tournament, major-league-tournament, mlc, odi-men, odi-women, one-day-cup, plunket-shield, psl, sa20, smat, super-smash, super-smash-women, t20i-men, t20i-women, test-men, wpl. No odds, props or play-by-play: those, every earlier season and live data are on the API, free to start at https://yorkerapi.com/signup?utm_source=github&utm_medium=pack&utm_campaign=yorkerapi-pack.
 
 ## Files
 
@@ -146,6 +146,12 @@ Seasons: 2025, 2025-26, 2026. Season naming: the year a season or series starts.
 | `yorkerapi-sa20-2025-26-innings.csv` | 62 |
 | `yorkerapi-sa20-2025-26-matches.csv` | 31 |
 | `yorkerapi-sa20-2025-26-standings.csv` | 6 |
+| `yorkerapi-smat-2026-27-batting.csv` | 464 |
+| `yorkerapi-smat-2026-27-bowling.csv` | 308 |
+| `yorkerapi-smat-2026-27-elo.csv` | 38 |
+| `yorkerapi-smat-2026-27-innings.csv` | 132 |
+| `yorkerapi-smat-2026-27-matches.csv` | 66 |
+| `yorkerapi-smat-2026-27-standings.csv` | 38 |
 | `yorkerapi-super-smash-2025-26-batting.csv` | 98 |
 | `yorkerapi-super-smash-2025-26-bowling.csv` | 63 |
 | `yorkerapi-super-smash-2025-26-elo.csv` | 6 |
