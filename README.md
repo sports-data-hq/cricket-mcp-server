@@ -76,7 +76,7 @@ It forwards to the hosted server with your key, so every tool and credit cost is
 - **Google Sheets:** `=SDHQ("yorkerapi","list_competitions")` fills a live table: https://sportsdatahq.com/sheets?utm_source=github&utm_medium=readme&utm_campaign=yorkerapi-mcp
 - **REST:** `POST https://mcp.yorkerapi.com/v1/<tool>` with an `x-api-key` header: https://yorkerapi.com/docs?utm_source=github&utm_medium=readme&utm_campaign=yorkerapi-mcp
 
-## Tools (18)
+## Tools (19)
 
 | Tool | What it returns |
 |------|-----------------|
@@ -98,6 +98,7 @@ It forwards to the hosted server with your key, so every tool and credit cost is
 | `get_win_probability` | A match's win-probability worm over by over, and the balls that swung it |
 | `get_market_vs_model` | In-play prices beside our win probability, lined up to the exact ball |
 | `get_line_movement` | Every pregame snapshot by book, the market line over time, and in-play prices |
+| `get_data_status` | How fresh each dataset is: last updated, update cadence and status |
 
 Competitions are filters on one dataset: Tests, ODIs and T20Is, the IPL, Big Bash, PSL, CPL, T20 Blast, The Hundred, SA20, ILT20, county cricket, the WBBL, WPL and more (`list_competitions`).
 
