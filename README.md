@@ -51,13 +51,13 @@ All nine sports' skills live in [sports-data-hq/sportsdatahq-skills](https://git
 
 ## Connect
 
-Most clients connect to `https://mcp.yorkerapi.com/mcp` directly with the header `x-api-key: YOUR_KEY`:
+Most clients connect to `https://mcp.yorkerapi.com/mcp` directly:
 
 ```json
-{ "mcpServers": { "yorkerapi": { "type": "http", "url": "https://mcp.yorkerapi.com/mcp", "headers": { "x-api-key": "YOUR_KEY" } } } }
+{ "mcpServers": { "yorkerapi": { "type": "http", "url": "https://mcp.yorkerapi.com/mcp" } } }
 ```
 
-The key can also be sent as `Authorization: Bearer`, or as `?key=` on the URL for clients that cannot send headers. Connecting and listing tools works without a key; calling a tool needs one.
+Your client signs you in the first time it uses the server (in Claude Code, run `/mcp`). To use a key instead, set it as the environment variable `YORKERAPI_API_KEY` yourself and reference it from the config (see [llms-install.md](llms-install.md)). Do not put a key in the URL, and do not paste it into a chat with an AI assistant. Connecting and listing tools works without a key; calling a tool needs one.
 
 For a client that launches a local process instead:
 
